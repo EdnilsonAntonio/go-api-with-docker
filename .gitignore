@@ -1,0 +1,23 @@
+# Binários e builds
+/bin/
+main
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Dependências do Go (se usar vendor)
+vendor/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de ambiente (não versionar secrets)
+.env
+.env.local
